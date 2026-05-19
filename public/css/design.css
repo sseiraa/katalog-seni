@@ -1,0 +1,151 @@
+body { 
+    background-color: #d7ccc8; 
+    background-image: url("https://www.transparenttextures.com/patterns/batik.png");
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+.gallery-header {
+    padding-top: 50px;
+    margin-bottom: 40px;
+}
+
+.gallery-header h2 {
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #4e342e !important;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.header-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px; 
+    margin-top: 20px;
+}
+
+.btn-main {
+    border-radius: 30px !important;
+    text-transform: none !important;
+    font-weight: 600 !important;
+    padding: 0 20px !important;
+    height: 40px !important;
+    line-height: 40px !important;
+    display: inline-flex;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15) !important;
+    transition: 0.3s;
+}
+
+.brown-gold { background-color: #8d6e63 !important; }
+.terracotta { background-color: #bf360c !important; }
+
+.btn-main:hover {
+    transform: scale(1.05);
+}
+
+.card { 
+    border-radius: 20px !important; 
+    overflow: hidden; 
+    border: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1) !important;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    background: #fafafa;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+}
+
+.card-image img { 
+    height: 280px !important; 
+    object-fit: cover;
+}
+
+.card-image .card-title {
+    background: rgba(78, 52, 46, 0.7) !important;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    width: 100%;
+    font-weight: 700 !important;
+    padding: 15px 20px !important;
+    font-size: 1.1rem !important;
+}
+
+.chip-artist {
+    background-color: #efebe9 !important;
+    color: #5d4037 !important;
+    font-weight: 600;
+}
+
+.card-content {
+    padding: 20px !important;
+    min-height: 140px;
+}
+
+.card-action {
+    border-top: 1px solid #efebe9 !important;
+    padding: 15px !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; 
+}
+
+.btn-pill {
+    border-radius: 8px !important; 
+    font-weight: 700 !important;
+    font-size: 0.7rem !important;
+    height: 32px !important;
+    line-height: 32px !important;
+    flex: 1; 
+    max-width: 110px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+    border: none;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.btn-main {
+    border-radius: 30px !important;
+    text-transform: none !important;
+    font-weight: 600 !important;
+    padding: 0 20px !important;
+    height: 40px !important;
+    line-height: 40px !important;
+    display: inline-flex;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15) !important;
+    transition: 0.3s;
+    color: white !important; 
+    text-decoration: none !important;
+}
+
+.btn-main i {
+    color: white !important;
+}
+
+.btn-pill i {
+    font-size: 1rem !important;
+    margin-right: 4px !important;
+}
+
+.btn-edit {
+    background-color: #a1887f !important;
+    color: white !important;
+}
+
+.btn-delete {
+    background-color: #d84315 !important;
+    color: white !important;
+}
+
+.btn-pill:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
